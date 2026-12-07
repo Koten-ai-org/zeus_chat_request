@@ -8,11 +8,11 @@
 | **Spec** | [CONSTITUTION_DESIGN_v3.md](../../../docs/CONSTITUTION_DESIGN_v3.md) |
 | **JSON** | `min/chat_request_<mode>_base-9.2.json` |
 | **Text** | `text/chat_request_<mode>_base-9.2.txt` |
-| **Status** | Released catalog, 2026-12-07. Numbered name of `base-9.1-prototype-5`. Not embedded. `CURRENT.json` stays base-1. The lab image still serves base-9.1. The earlier prototype folders stay. |
+| **Status** | Catalog release, 2026-12-07. The released catalog is now base-9.3. Numbered name of `base-9.1-prototype-5`. Not embedded. `CURRENT.json` stays base-1. The lab image still serves base-9.1. The earlier prototype folders stay. |
 
 ## What changed
 
-The bytes are the constitution v3 cut that was `base-9.1-prototype-5`. This folder is the released catalog. There is no new diet.
+The bytes are the constitution v3 cut that was `base-9.1-prototype-5`. This folder was the released catalog on 2026-12-07. The released catalog is now base-9.3. There is no new diet in this folder.
 
 - One facet stays its own call. Facets that share one full-text index and no named rail are one `search` with `strategy` `fts`, then `project` on `@step.doc_keys`.
 - A phrase with no indexed field clause stays hybrid, or a node-vector search. Two such phrases stay the hybrid pipeline example.

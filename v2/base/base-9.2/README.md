@@ -1,6 +1,6 @@
 # base-9.2
 
-Released catalog, 2026-12-07. Numbered name of the constitution v3 cut that was [`base-9.1-prototype-5`](../base-9.1-prototype-5/). Not embedded. The lab image still serves base-9.1. `CURRENT.json` stays base-1. **Design docs** live under [`docs/`](../../../docs/) (not duplicated here).
+**This folder was the released catalog (2026-12-07).** The released catalog is now [base-9.3](../base-9.3/). Numbered name of the constitution v3 cut that was [`base-9.1-prototype-5`](../base-9.1-prototype-5/). Not embedded. The lab image still serves base-9.1. `CURRENT.json` stays base-1. **Design docs** live under [`docs/`](../../../docs/) (not duplicated here).
 
 | | |
 | --- | --- |

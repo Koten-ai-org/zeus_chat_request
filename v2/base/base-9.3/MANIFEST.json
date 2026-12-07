@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "base_id": "base-9.3",
+  "kind": "base",
+  "status": "numbered",
+  "note": "base-9.3 is the released catalog, 2026-12-07. It is the numbered name of the kept grok-4.7 diet base-9.2-diet-014. Parent numbered catalog is base-9.2. Not embedded. The lab image still serves base-9.1. Contract hashes stay the stamps copied from base-9.2. CURRENT.json stays base-1. The diet experiment folders stay local and are not part of this release.",
+  "paths": {
+    "min": "v2/base/base-9.3/min",
+    "text": "v2/base/base-9.3/text",
+    "bible": "docs/BIBLE.md",
+    "roadmap": "docs/ROADMAP.md",
+    "create_base": "docs/CREATE_BASE.md",
+    "response_output_schema": "v2/base/base-9.3/response_output_schema.json",
+    "response_output_example": "v2/base/base-9.3/response_output_example.json"
+  },
+  "parent_source": "v2/base/base-9.2-diet-014",
+  "updated_at": "2026-12-07T10:33:55Z",
+  "generator": "scripts/new_base.py",
+  "catalogs": [
+    {
+      "file": "v2/base/base-9.3/min/chat_request_analytics_base-9.3.json",
+      "mode": "analytics",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49326
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_auto_base-9.3.json",
+      "mode": "auto",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49688
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_code_base-9.3.json",
+      "mode": "code",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49960
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_custom_base-9.3.json",
+      "mode": "custom",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49222
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_fraud_base-9.3.json",
+      "mode": "fraud",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 50099
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_open_base-9.3.json",
+      "mode": "open",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49330
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_private_base-9.3.json",
+      "mode": "private",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49388
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_regulated_base-9.3.json",
+      "mode": "regulated",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49869
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_research_base-9.3.json",
+      "mode": "research",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49985
+    },
+    {
+      "file": "v2/base/base-9.3/min/chat_request_tenant_base-9.3.json",
+      "mode": "tenant",
+      "base_id": "base-9.3",
+      "prototype": false,
+      "bytes": 49400
+    }
+  ]
+}
