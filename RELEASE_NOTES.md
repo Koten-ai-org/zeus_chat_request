@@ -8,7 +8,7 @@ Published **Zeus V2 chat_request** catalogs for Zeus Client, Developer Helper MC
 | **Format** | `zeus.chat_request.v2` |
 | **Production pin** | **base-1** — `CURRENT.json` · `v2/min/` |
 | **Candidate pack** | **base-5** wire line — `v2/base/base-5/` (last breaking freeze; not pin) |
-| **Released catalog** | **base-9.0** — 2026-11-22. Constitution v2, numbered name of base-9-prototype-7 ([v2/base/base-9.0/](v2/base/base-9.0/)). Parent **base-8.0**. The earlier base-9-prototype folders stay. The local Zeus 5.5TH tree still serves **base-7.1** and also embeds base-6.1. `CURRENT.json` stays base-1. The 2026-11-22 suite measured these bytes as base-9-prototype-7. The current question lock has not been run. Not the pin. |
+| **Released catalog** | **base-9.2** — 2026-12-07. Constitution v3, numbered name of base-9.1-prototype-5 ([v2/base/base-9.2/](v2/base/base-9.2/)). Previous catalog **base-9.0**. Not embedded. The lab image still serves **base-9.1**. `CURRENT.json` stays base-1. The 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, net −1. Not the pin. |
 | **Prior content** | base-6.1 report stamps · base-6 soft `hints.*` · base-5.3 skinny/world-model · base-5.2 dual gaps · base-5.1 modes |
 | **Prior candidate** | **base-4** — `v2/base/base-4/` |
 | **Roadmap** | [ROADMAP.md](docs/ROADMAP.md) |
@@ -16,6 +16,20 @@ Published **Zeus V2 chat_request** catalogs for Zeus Client, Developer Helper MC
 | **Helios emit wishlist** | [HELIOS_WISHLIST_FOR_CHAT_REQUEST.md](docs/HELIOS_WISHLIST_FOR_CHAT_REQUEST.md) |
 
 ---
+
+## base-9.2 — 2026-12-07
+
+Catalog release. Not a `CURRENT.json` pin flip. Not a Zeus embed change. The model text is the base-9.1-prototype-5 cut.
+
+### Highlights
+
+- **base-9.2 constitution v3:** [`v2/base/base-9.2/`](v2/base/base-9.2/) — numbered name of [`v2/base/base-9.1-prototype-5/`](v2/base/base-9.1-prototype-5/), **additive** (not a wire break). `CURRENT.json` stays **base-1**. The lab image `zeus:1.0.0-beta.3-ze488-proto5` still serves **base-9.1**. base-9.2 is not in that image. The previous released catalog is base-9.0.
+  - Facets that share one full-text index and no named rail are one `search` with `strategy` `fts`, then `project` on `@step.doc_keys`. A `zeus_text_lowercase` field goes in `matches`. A non-id, non-fk keyword goes in `terms`. A number or a date goes in `ranges`. A boolean goes in `booleans`. A phrase with no indexed field clause stays hybrid. Two such phrases stay the hybrid pipeline example. `traverse` keeps the two `walk_path` examples.
+  - Each mode keeps the contract hash copied from base-9.1-prototype-5. The hash was not invented. Analytics stays `md5:5aacbf1d7a4d9d5de9436cdffbce050f`. `assemble_mode_prompts.py` was not run. `_base_meta.base_id` is still the inherited `base-6.1`. `contract.parent_base_id` is still the inherited `base-9.1-prototype-1` stamp. `_lineage.parent_base_id` is `base-9.1-prototype-5`.
+  - `verify_base_pack.py --base 9.2` and `diff_modes.py --fail-if-clone` passed. `scan_catalogs.py` count is **300**. The v1 exam still has one open item, `search_examples`, the same item prototype-5 had. That count is not accuracy. The exam is still the v1 chart.
+  - Analytics file is 52,295 characters (13,094 tk, 52,376 bytes). System text is 13,982 characters, the same length as base-9.1-prototype-5. Versus the previous released catalog base-9.0, the file is +3,297 characters and the system text is −2,258 characters.
+  - The 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, better 0, worse 1, same 21, net −1. The miss was `travel-beach-itinerary`. The current lock replaces that row with `travel-quiet-weekend`. That one question was a same. The rest of the current lock has not been re-run.
+  - Hop: [docs/migration/base-9.1-prototype-5_to_base-9.2/](docs/migration/base-9.1-prototype-5_to_base-9.2/)
 
 ## base-9.0 — 2026-11-22
 

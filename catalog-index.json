@@ -2,9 +2,549 @@
   "schema_version": 1,
   "description": "Auto-scanned chat_request*.json under v2/ for the inspector UI",
   "scan_glob": "v2/**/chat_request*.json",
-  "count": 280,
-  "updated_at": "2026-11-22T20:19:16Z",
+  "count": 300,
+  "updated_at": "2026-12-07T03:11:57Z",
   "catalogs": [
+    {
+      "file": "v2/base/base-9.2/min/chat_request_analytics_base-9.2.json",
+      "mode": "analytics",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:5aacbf1d7a4d9d5de9436cdffbce050f",
+        "id": "analytics_base5_2",
+        "name": "V2 analytics \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "72320def0841a049fdb044c65b840fbcdc711a1965260459146525011395fc77",
+      "bytes": 52376
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_auto_base-9.2.json",
+      "mode": "auto",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:cb0e5e05c63ef4e1cbbb1fb271fb462c",
+        "id": "auto_base5_2",
+        "name": "V2 auto \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "3eb3da45a0d30bc5dd540b5364fd990160e6e3b69ad3a240a935a5b903200aa5",
+      "bytes": 52738
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_code_base-9.2.json",
+      "mode": "code",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:f6f9d780be9c7c7a18dae2a91dbc2d9d",
+        "id": "code_base5_2",
+        "name": "V2 code \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "9511a1bf1b0cf5fdf8a09737571d22fdcbb91dee836be419c2a855427d8f4f33",
+      "bytes": 53010
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_custom_base-9.2.json",
+      "mode": "custom",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:fcfd99157dcf6ff7dbba0c916cfba48c",
+        "id": "custom_base5_2",
+        "name": "V2 custom \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "db05cd61498b216a4a1ff063aa785a7d3892183e504ff93bb544f767309dd5d4",
+      "bytes": 52272
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_fraud_base-9.2.json",
+      "mode": "fraud",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:402227b9894e48d63723b54e11cb5fc1",
+        "id": "fraud_base5_2",
+        "name": "V2 fraud \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "f8df205e54b445cfdb1a27002fd8e73f49a54dce5dc24b3c30f8ce0688d55361",
+      "bytes": 53149
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_open_base-9.2.json",
+      "mode": "open",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:2185889a077263d5a80bf238921084cf",
+        "id": "open_base5_2",
+        "name": "V2 open \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "1ae6b57a0324eeb371560abd679ccab51b90df6940b4a1d093af35cd4b678311",
+      "bytes": 52380
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_private_base-9.2.json",
+      "mode": "private",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:2f148551bb803121705e3ccadbccfff7",
+        "id": "private_base5_2",
+        "name": "V2 private \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "5f57d0223287fb4cb2e1adc358c27b46782a12b1331cc3795d78e87c369a4872",
+      "bytes": 52438
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_regulated_base-9.2.json",
+      "mode": "regulated",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:269e553d190f3f388e0cabf1c18ed026",
+        "id": "regulated_base5_2",
+        "name": "V2 regulated \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "296ea262f06cd85eb06767c5b286de232cfeffb963d0cc8076130747d148176f",
+      "bytes": 52919
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_research_base-9.2.json",
+      "mode": "research",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:a0cce1a9161e45325fdc69358fe04e9f",
+        "id": "research_base5_2",
+        "name": "V2 research \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "02d1b0f4f0df20b2361ad958057b123fd1eec03630d5ecddf1617d5f52cd7008",
+      "bytes": 53035
+    },
+    {
+      "file": "v2/base/base-9.2/min/chat_request_tenant_base-9.2.json",
+      "mode": "tenant",
+      "folder": "v2/base/base-9.2/min",
+      "folder_label": "base/base-9.2/min",
+      "base_id": "base-9.2",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": false,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:119621eda0515a29b0e2b6778cd4ca41",
+        "id": "tenant_base5_2",
+        "name": "V2 tenant \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.2"
+      },
+      "sha256": "0a503dc79a71b6d4ef5bfab4dfae2155e215814edcdfcdfe25cbce4326cde62b",
+      "bytes": 52450
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_analytics_base-9.1-prototype-5.json",
+      "mode": "analytics",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:5aacbf1d7a4d9d5de9436cdffbce050f",
+        "id": "analytics_base5_2",
+        "name": "V2 analytics \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "566e0fe3a4f7f6900ea3136ae3722152c7a63c136d9e247d075fa226c18ae811",
+      "bytes": 52412
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_auto_base-9.1-prototype-5.json",
+      "mode": "auto",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:cb0e5e05c63ef4e1cbbb1fb271fb462c",
+        "id": "auto_base5_2",
+        "name": "V2 auto \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "d735a8341b9cd86bf458ca318e7e632e3ade622a2db11c34876aa3523b029aa6",
+      "bytes": 52774
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_code_base-9.1-prototype-5.json",
+      "mode": "code",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:f6f9d780be9c7c7a18dae2a91dbc2d9d",
+        "id": "code_base5_2",
+        "name": "V2 code \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "a91a83d54b26e1fe409d43f449e8fa202880d2fb87d26f2265ba7fd8d66a62f9",
+      "bytes": 53046
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_custom_base-9.1-prototype-5.json",
+      "mode": "custom",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:fcfd99157dcf6ff7dbba0c916cfba48c",
+        "id": "custom_base5_2",
+        "name": "V2 custom \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "888778cac655b6741722b5b60742fc762765ecedd66948e90bf62fa96c9057c9",
+      "bytes": 52308
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_fraud_base-9.1-prototype-5.json",
+      "mode": "fraud",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:402227b9894e48d63723b54e11cb5fc1",
+        "id": "fraud_base5_2",
+        "name": "V2 fraud \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "73c8c259a5f90b7f0281b73f56212756925d8cac12b4d78aa19f3a41442996ad",
+      "bytes": 53185
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_open_base-9.1-prototype-5.json",
+      "mode": "open",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:2185889a077263d5a80bf238921084cf",
+        "id": "open_base5_2",
+        "name": "V2 open \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "bfb4679fc09acaf6a827143fe639fa32c75c40f9645a8bdf97b08c0e08ed03cd",
+      "bytes": 52416
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_private_base-9.1-prototype-5.json",
+      "mode": "private",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:2f148551bb803121705e3ccadbccfff7",
+        "id": "private_base5_2",
+        "name": "V2 private \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "23700ed9698d6bbc1d83fad4cb2e6044d6402e00916ea731184407c15f16f699",
+      "bytes": 52474
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_regulated_base-9.1-prototype-5.json",
+      "mode": "regulated",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:269e553d190f3f388e0cabf1c18ed026",
+        "id": "regulated_base5_2",
+        "name": "V2 regulated \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "fea0de3ba95a99ac5c56a36e71c7b8523dd1559a7d00e54a8d3a0b7ed83c2406",
+      "bytes": 52955
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_research_base-9.1-prototype-5.json",
+      "mode": "research",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:a0cce1a9161e45325fdc69358fe04e9f",
+        "id": "research_base5_2",
+        "name": "V2 research \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "85f76f96f4d76f16f0ce37cfeb2cd1553a7502a6bdec1ac713b57652f00eac9a",
+      "bytes": 53071
+    },
+    {
+      "file": "v2/base/base-9.1-prototype-5/min/chat_request_tenant_base-9.1-prototype-5.json",
+      "mode": "tenant",
+      "folder": "v2/base/base-9.1-prototype-5/min",
+      "folder_label": "base/base-9.1-prototype-5/min",
+      "base_id": "base-9.1-prototype-5",
+      "custom_id": null,
+      "profile": "v2_min",
+      "format": "zeus.chat_request.v2",
+      "version": 2,
+      "prototype": true,
+      "verb_count": 14,
+      "contract": {
+        "builder": "base-4",
+        "hash": "md5:119621eda0515a29b0e2b6778cd4ca41",
+        "id": "tenant_base5_2",
+        "name": "V2 tenant \u00b7 base-5.2",
+        "scope": "prototype/_unbound",
+        "built_at": "2026-07-26T04:47:57Z",
+        "built_by": "zeus_chat_request base-4",
+        "prototype": true,
+        "parent_base_id": "base-9.1-prototype-1",
+        "text_pack_base_id": "base-9.1-prototype-5"
+      },
+      "sha256": "87a0b221d285d63a4fbd59fb452a6f067ebe55ecf7f5fcde70a4754f9da284e0",
+      "bytes": 52486
+    },
     {
       "file": "v2/base/base-9.0/min/chat_request_analytics_base-9.0.json",
       "mode": "analytics",
@@ -4079,8 +4619,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "fec318e5b8d004044a0b41b957de8f367809a9b325df0f486f8a0796e3a86ef2",
-      "bytes": 45921
+      "sha256": "64140056204c4a58f05008f4d62ce50184dc86e3d3c5df3b60f9b13ffb2f55dd",
+      "bytes": 45237
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_auto_base-7.0.json",
@@ -4106,8 +4646,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "1e1d5b1740735005f78900be14ea1fb844caaeebe35c8ad24af932815b837174",
-      "bytes": 45770
+      "sha256": "36edd046e9c004367c2ea80f1ed557a64c03b8f10585e35b2bdea8b5ec0c062a",
+      "bytes": 45086
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_code_base-7.0.json",
@@ -4133,8 +4673,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "fbc9c85d80a5826eaf00c8db8da29c6c6988895f823cc2cb8a6fedc0ce67bcfe",
-      "bytes": 46033
+      "sha256": "dd044015e6e70fd0b3ac7a77c3c66c3105b9d919e32fef062974f374101e59cb",
+      "bytes": 45349
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_custom_base-7.0.json",
@@ -4160,8 +4700,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "0968a0c72849378fab369520a7ee0ba5fd1089c451aac4c76339e7a78244b9b7",
-      "bytes": 45323
+      "sha256": "9e4b1a09f3ea38c659e4761067ca07f57182088cf0b53cdc534d240961a1e42f",
+      "bytes": 44639
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_fraud_base-7.0.json",
@@ -4187,8 +4727,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "7dee756994f3a60c4ce1150bca30377a6f1c5c01fe1dee3a3e62216385f379e1",
-      "bytes": 46270
+      "sha256": "5abd6a7cdcfdd5c21689a5f92719b11645879a5e769034e8a9ae8c93367ba0c1",
+      "bytes": 45586
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_open_base-7.0.json",
@@ -4214,8 +4754,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "e3881500f681c5beacba88d5c00198176df4a960836e665356f4ea1cc5e1f0d1",
-      "bytes": 45424
+      "sha256": "38eded30f4f2fdeedc2ef5f4b8bc80a481721c3117b1fee995777c9e891d04a2",
+      "bytes": 44740
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_private_base-7.0.json",
@@ -4241,8 +4781,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "59604eedc38bc994121aa8d3340130e20706543b9401931982932631f1a88f24",
-      "bytes": 45433
+      "sha256": "7de64b18d2c7a56ca7972998213bc6dc449e5b8288c241aff7765ab9655a0d19",
+      "bytes": 44749
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_regulated_base-7.0.json",
@@ -4268,8 +4808,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "9913378f6a17aec0e841d2ffcaa77f360268da19a1965cb7500a36a6598ab3d5",
-      "bytes": 46012
+      "sha256": "d03f59b960d1833890b50864cdf7aae8b0180cdd4eee638899b0df64d845097b",
+      "bytes": 45328
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_research_base-7.0.json",
@@ -4295,8 +4835,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "58dc6e1b6b197f39e0957ebd9c342f303ebe3cccc66985a4e7d34702ee68edfc",
-      "bytes": 46071
+      "sha256": "8c74863c81fdc7ef8c8792cf156e4ed64ee4339620a0773e8863f8567046466d",
+      "bytes": 45387
     },
     {
       "file": "v2/base/base-7.0/min/chat_request_tenant_base-7.0.json",
@@ -4322,8 +4862,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.0"
       },
-      "sha256": "a9a1aadd3b281d9863047916ded2c97c4fb8ebe764f8812c00f141024cfa0532",
-      "bytes": 45454
+      "sha256": "10f76dac91ceff4ad7273befe4ef65d935622196d30a8505d0cdde19135a51f4",
+      "bytes": 44770
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_analytics_base-7.x.json",
@@ -4349,8 +4889,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "6793955d7d4ad11cc458cadddfadbef311f6c48de711cb80994756955ce8832f",
-      "bytes": 45921
+      "sha256": "d7a7ca8da4fd9047ba437aecc24637e3c22a569cf5bc34a535019ce171f0700e",
+      "bytes": 45237
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_auto_base-7.x.json",
@@ -4376,8 +4916,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "4f25710753a30d4a74f1d8c87135b0321b19294195bbec71723f4398c4e23e52",
-      "bytes": 45770
+      "sha256": "97928f47b325c48b2eab044fa9929921d19ba58a2a34b3abd0fc7d2fe50b26d8",
+      "bytes": 45086
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_code_base-7.x.json",
@@ -4403,8 +4943,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "9ea71d1c8cfdc891262e175ec37375cbdc39f2cd4cf14b38b477c21155771e3b",
-      "bytes": 46033
+      "sha256": "a9a1e172dfb67d78c9a339e51121b90222026485bc35c103e2b217b6a47e98e3",
+      "bytes": 45349
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_custom_base-7.x.json",
@@ -4430,8 +4970,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "36280fb0ed86238e0c707ad4c115fb071e5b615b664622e9f74c3835d2abe310",
-      "bytes": 45323
+      "sha256": "e52a670f653ab2b811ac54fe584164d0a2988e17b5f50c6d3fe6ef3c198b88d2",
+      "bytes": 44639
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_fraud_base-7.x.json",
@@ -4457,8 +4997,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "541a6f3a80029bc3618500b39c6ea2824f0b3355dec8a028a20b640ce32a19e1",
-      "bytes": 46270
+      "sha256": "c7810b1e4585c8233e6293de5627203c0f2663d5037caf574d9e50d524643687",
+      "bytes": 45586
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_open_base-7.x.json",
@@ -4484,8 +5024,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "67e0a51fc28965c32ebeca12447deffdbbbaf69b8fc80db1ffff3bf90049a752",
-      "bytes": 45424
+      "sha256": "bacead949896de915532790319742d277ee92118f89d851eae2afafedb920b66",
+      "bytes": 44740
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_private_base-7.x.json",
@@ -4511,8 +5051,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "89e24c641316929c24e8819dfa9f0503a077c08c558aa3b63db4f7ad1e2ec18f",
-      "bytes": 45433
+      "sha256": "0aa5ea8909491146976c9b2564f04431b9c5be560925ce42c145a5c2ffe9b6ee",
+      "bytes": 44749
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_regulated_base-7.x.json",
@@ -4538,8 +5078,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "f81bc1cc43eb989ed6d2846322633e8f23f8fa33f4af64c4f163b2fa5d45fa66",
-      "bytes": 46012
+      "sha256": "8b120f73a64f5a8f1664987c5214e40b59a0a18eb8b30dfe9f35b9d4aa7749ca",
+      "bytes": 45328
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_research_base-7.x.json",
@@ -4565,8 +5105,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "01c1d1e546d76d4cd92ad129f9b7a91c9fdeb437d32786b1e3864db7d90eaa9e",
-      "bytes": 46071
+      "sha256": "5872d38b43b3716a2c5ff858cb96d8ff1564586618e1e90cca2666159d75a4ce",
+      "bytes": 45387
     },
     {
       "file": "v2/base/base-7.x/min/chat_request_tenant_base-7.x.json",
@@ -4592,8 +5132,8 @@
         "parent_base_id": "base-5.1",
         "text_pack_base_id": "base-7.x"
       },
-      "sha256": "ef8a54ee55464f42cb0e1c6b75907aa3a456a95b758c06328dd2786a676a736f",
-      "bytes": 45454
+      "sha256": "6ea28e27b541825a8465d42cef6c0786423ac94436d79857cb5ef3d6bacbe527",
+      "bytes": 44770
     },
     {
       "file": "v2/base/base-6.2/min/chat_request_analytics_base-6.2.json",

@@ -1,6 +1,6 @@
 # Agent notes — zeus_chat_request
 
-> **Call law** · [docs/CONSTITUION_DESIGN.md](docs/CONSTITUION_DESIGN.md) still gates base-8.0. The v2 spec is [docs/CONSTITUION_DESIGN_v2.md](docs/CONSTITUION_DESIGN_v2.md). Released catalog **base-9.0** (2026-11-22, numbered name of **base-9-prototype-7**, parent **base-8.0**). The earlier base-9-prototype folders stay. `CURRENT.json` stays **base-1**. Zeus embed stays **base-6.1** and **base-7.1**. The 2026-11-22 suite measured these bytes as base-9-prototype-7. The current question lock has not been run.
+> **Call law** · [docs/CONSTITUION_DESIGN.md](docs/CONSTITUION_DESIGN.md) still gates base-8.0. The v2 spec is [docs/CONSTITUION_DESIGN_v2.md](docs/CONSTITUION_DESIGN_v2.md). The v3 spec is [docs/CONSTITUTION_DESIGN_v3.md](docs/CONSTITUTION_DESIGN_v3.md). Released catalog **base-9.2** (2026-12-07, numbered name of **base-9.1-prototype-5**). The previous released catalog is **base-9.0**. `CURRENT.json` stays **base-1**. base-9.2 is not embedded. The lab image still serves **base-9.1**. The 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, net −1. The current lock's `travel-quiet-weekend` question was a same. The rest of that lock has not been re-run.
 
 **Last reviewed:** 2026-07-26  
 **This repo owns chat_request BASE packs and BASE design.** Zeus engine and zeus_client must stay aligned with the BASE you target.
@@ -8,7 +8,7 @@
 | | |
 | --- | --- |
 | **Production pin** | **base-1** — `CURRENT.json` · `v2/min/` |
-| **Released catalog** | **base-9.0** (2026-11-22, `v2/base/base-9.0/`). Numbered name of **base-9-prototype-7**. Parent **base-8.0**. The earlier prototype folders stay. Not the `CURRENT.json` pin. |
+| **Released catalog** | **base-9.2** (2026-12-07, `v2/base/base-9.2/`). Numbered name of **base-9.1-prototype-5**. Previous released catalog **base-9.0**. Not embedded. Not the `CURRENT.json` pin. |
 | **Earlier snapshots** | base-5 wire freeze and later hops in [docs/migration/README.md](docs/migration/README.md). Each folder is a full pullable build. |
 | **Trains = folders** | Never apply a train only via `content_train` on a parent pack. New train → **new** `v2/base/base-<id>/` · Diff parent vs child |
 | **Modes / gaps docs** | [MODE.md](docs/MODE.md) · [WISH_I_KNEW_DUAL.md](docs/WISH_I_KNEW_DUAL.md) · **CR-25** snapshot layout |

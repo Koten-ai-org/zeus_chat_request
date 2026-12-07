@@ -12,6 +12,8 @@
 >
 > Amended **2026-11-22**. The probe statement's four clauses and the `walk_path` empty-list guard are in the model text. That cut is [base-9-prototype-7](../v2/base/base-9-prototype-7/). [base-9-prototype-6](../v2/base/base-9-prototype-6/) still leaves those four clauses and the guard off the model text. The parent walk waits until that parent `find` returns keys. The numbered name of that cut is [base-9.0](../v2/base/base-9.0/). Parent released catalog is base-8.0. The model text is the same.
 >
+> Constitution v3 is [CONSTITUTION_DESIGN_v3.md](CONSTITUTION_DESIGN_v3.md). Its numbered folder is [base-9.2](../v2/base/base-9.2/), the name of [base-9.1-prototype-5](../v2/base/base-9.1-prototype-5/). That page replaces the search lines it names. This page stays the law base-9.0 was cut from.
+>
 > The API table is the reference for `narrow_to`, the published list, and the next slot. It was read from the handlers on **2026-11-21**. `pipeline.go` and [Zeus `pipeline.md` §4.2](../../Zeus/docs/API/V2/pipeline.md) still describe every `narrow_to` as a post-filter. Hybrid, vector, find, get, and walk have moved past that. This page follows the handlers.
 
 ## The platform
