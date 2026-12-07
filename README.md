@@ -2,7 +2,7 @@
 
 **Published Zeus V2 chat_request catalogs** for Zeus Client, Developer Helper MCP, demos, and coding agents.
 
-> **Doc status** · last reviewed **2026-12-07** · `CURRENT.json` **base-1** · released catalog **base-9.2** (2026-12-07) (numbered name of **base-9.1-prototype-5**, constitution v3) · previous catalog **base-9.0** · base-9.2 is not embedded · the lab image still serves **base-9.1** · the 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, net −1 · the current lock's `travel-quiet-weekend` question was a same · the rest of that lock has not been re-run · **[COMPAT.md](COMPAT.md)** = Zeus × BASE × zeus_client matrix
+> **Doc status** · last reviewed **2026-12-07** · `CURRENT.json` **base-1** · released catalog **base-9.3** (2026-12-07) (numbered name of the kept grok-4.7 diet **base-9.2-diet-014**) · previous catalog **base-9.2** · base-9.3 is not embedded · the lab image still serves **base-9.1** · analytics file 49,247 characters versus base-9.2 at 52,295 · no single page of base-9.2 versus base-9.3 · the last kept grok-4.7 page was diet-014 versus diet-012, 21/22 versus 21/22, net 0, rounds 62 versus 62 · mercury-3 did not confirm this stack · **[COMPAT.md](COMPAT.md)** = Zeus × BASE × zeus_client matrix
 
 ![Assembled prompt flow](images/assembled_prompt.svg)
 

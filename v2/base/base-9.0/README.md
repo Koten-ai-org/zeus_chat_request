@@ -1,6 +1,6 @@
 # base-9.0
 
-**This folder was the released catalog (2026-11-22).** The released catalog is now [base-9.2](../base-9.2/). Numbered name of the constitution v2 cut that was [`base-9-prototype-7`](../base-9-prototype-7/). Parent released catalog is [`base-8.0`](../base-8.0/). Not the `CURRENT.json` pin. **Design docs** live under [`docs/`](../../../docs/) (not duplicated here).
+**This folder was the released catalog (2026-11-22).** The released catalog is now [base-9.3](../base-9.3/). Numbered name of the constitution v2 cut that was [`base-9-prototype-7`](../base-9-prototype-7/). Parent released catalog is [`base-8.0`](../base-8.0/). Not the `CURRENT.json` pin. **Design docs** live under [`docs/`](../../../docs/) (not duplicated here).
 
 | | |
 | --- | --- |

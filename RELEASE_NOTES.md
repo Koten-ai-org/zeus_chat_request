@@ -8,7 +8,7 @@ Published **Zeus V2 chat_request** catalogs for Zeus Client, Developer Helper MC
 | **Format** | `zeus.chat_request.v2` |
 | **Production pin** | **base-1** — `CURRENT.json` · `v2/min/` |
 | **Candidate pack** | **base-5** wire line — `v2/base/base-5/` (last breaking freeze; not pin) |
-| **Released catalog** | **base-9.2** — 2026-12-07. Constitution v3, numbered name of base-9.1-prototype-5 ([v2/base/base-9.2/](v2/base/base-9.2/)). Previous catalog **base-9.0**. Not embedded. The lab image still serves **base-9.1**. `CURRENT.json` stays base-1. The 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, net −1. Not the pin. |
+| **Released catalog** | **base-9.3** — 2026-12-07. Diet of constitution v3, numbered name of base-9.2-diet-014 ([v2/base/base-9.3/](v2/base/base-9.3/)). Previous catalog **base-9.2**. Not embedded. The lab image still serves **base-9.1**. `CURRENT.json` stays base-1. Analytics file 49,247 characters versus 52,295. No single page of base-9.2 versus base-9.3. Not the pin. |
 | **Prior content** | base-6.1 report stamps · base-6 soft `hints.*` · base-5.3 skinny/world-model · base-5.2 dual gaps · base-5.1 modes |
 | **Prior candidate** | **base-4** — `v2/base/base-4/` |
 | **Roadmap** | [ROADMAP.md](docs/ROADMAP.md) |
@@ -16,6 +16,20 @@ Published **Zeus V2 chat_request** catalogs for Zeus Client, Developer Helper MC
 | **Helios emit wishlist** | [HELIOS_WISHLIST_FOR_CHAT_REQUEST.md](docs/HELIOS_WISHLIST_FOR_CHAT_REQUEST.md) |
 
 ---
+
+## base-9.3 — 2026-12-07
+
+Catalog release. Not a `CURRENT.json` pin flip. Not a Zeus embed change. The model text is the kept grok-4.7 diet of base-9.2.
+
+### Highlights
+
+- **base-9.3 diet:** [`v2/base/base-9.3/`](v2/base/base-9.3/) — numbered name of the local pack `base-9.2-diet-014`, **additive** (not a wire break). `CURRENT.json` stays **base-1**. The lab image `zeus:1.0.0-beta.3-ze488-proto5` still serves **base-9.1**. base-9.3 is not in that image. The previous released catalog is base-9.2. The diet folders stay local.
+  - `search` no longer has `ranges`. `matches`, `terms`, and `booleans` stay. Search WHEN defers to the access-path line. The `language / text_fts` bullet is shorter. Three vague-answer closing bullets and two Soft path hints bullets are gone. The probe essay stays. `return` still has `data_gaps` and `wish_i_knew`.
+  - Each mode keeps the contract hash copied from base-9.2. The hash was not invented. Analytics stays `md5:5aacbf1d7a4d9d5de9436cdffbce050f`. `assemble_mode_prompts.py` was not run. `_base_meta.base_id` is still the inherited `base-6.1`. `contract.parent_base_id` is still the inherited `base-9.1-prototype-1` stamp. `_lineage.parent_base_id` is `base-9.2-diet-014`. `_lineage.status` is `numbered`.
+  - `verify_base_pack.py --base 9.3` and `diff_modes.py --fail-if-clone` passed. `scan_catalogs.py` count is **310**. The v1 exam still has one open item, `search_examples`, the same item base-9.2 had. That count is not accuracy. The exam is still the v1 chart.
+  - Analytics file is 49,247 characters (12,332 tk, 49,326 bytes). System text is 12,379 characters. Versus base-9.2 the file is −3,048 characters and the system text is −1,603 characters. The diet file under the longer id was 49,280 characters. The extra 33 characters off that file are the shorter lineage id and status word, not another cut.
+  - There is no single page of base-9.2 versus these bytes. The kept grok-4.7 reasoning-low pages are diet-010 versus base-9.2 (19/22 versus 20/22, net +1, rounds 58 versus 57), diet-012 versus diet-010 (21/22 versus 22/22, net +1, rounds 57 versus 55), and diet-014 versus diet-012 (21/22 versus 21/22, net 0, rounds 62 versus 62). Beer walks that the parent hit still walked on that last page, and quiet-weekend stayed off `rail`. Mercury-3 did not confirm this stack.
+  - Hop: [docs/migration/base-9.2_to_base-9.3/](docs/migration/base-9.2_to_base-9.3/)
 
 ## base-9.2 — 2026-12-07
 
