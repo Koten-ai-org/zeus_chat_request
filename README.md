@@ -2,7 +2,7 @@
 
 **Published Zeus V2 chat_request catalogs** for Zeus Client, Developer Helper MCP, demos, and coding agents.
 
-> **Doc status** · last reviewed **2026-11-22** · `CURRENT.json` **base-1** · released catalog **base-9.0** (2026-11-22) (numbered name of **base-9-prototype-7**, parent **base-8.0**) · Zeus 5.5TH built-ins still **base-6.1** and **base-7.1** (served pin **base-7.1**, local tree) · the 2026-11-22 suite measured these bytes as base-9-prototype-7 · the current question lock has not been run · **[COMPAT.md](COMPAT.md)** = Zeus × BASE × zeus_client matrix
+> **Doc status** · last reviewed **2026-12-07** · `CURRENT.json` **base-1** · released catalog **base-9.2** (2026-12-07) (numbered name of **base-9.1-prototype-5**, constitution v3) · previous catalog **base-9.0** · base-9.2 is not embedded · the lab image still serves **base-9.1** · the 2026-12-06 full suite measured these bytes as base-9.1-prototype-5 against base-9.1: 21/22 versus 22/22, net −1 · the current lock's `travel-quiet-weekend` question was a same · the rest of that lock has not been re-run · **[COMPAT.md](COMPAT.md)** = Zeus × BASE × zeus_client matrix
 
 ![Assembled prompt flow](images/assembled_prompt.svg)
 
