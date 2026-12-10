@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "base_id": "base-9.4",
+  "kind": "base",
+  "status": "numbered",
+  "note": "base-9.4 is the numbered name of base-9.3-prototype-2, the sentence-review cut. Not embedded. Not a release. The pin stays base-9.2. Contract hashes stay the stamps copied from the parent. CURRENT.json stays base-1. base-9.3, prototype-1, and prototype-2 stay. The Couchbase query object is not this folder.",
+  "paths": {
+    "min": "v2/base/base-9.4/min",
+    "text": "v2/base/base-9.4/text",
+    "bible": "docs/BIBLE.md",
+    "roadmap": "docs/ROADMAP.md",
+    "create_base": "docs/CREATE_BASE.md",
+    "response_output_schema": "v2/base/base-9.4/response_output_schema.json",
+    "response_output_example": "v2/base/base-9.4/response_output_example.json"
+  },
+  "parent_source": "v2/base/base-9.3-prototype-2",
+  "updated_at": "2026-12-09T21:43:14Z",
+  "generator": "scripts/new_base.py",
+  "catalogs": [
+    {
+      "file": "v2/base/base-9.4/min/chat_request_analytics_base-9.4.json",
+      "mode": "analytics",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 48857
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_auto_base-9.4.json",
+      "mode": "auto",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49338
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_code_base-9.4.json",
+      "mode": "code",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49247
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_custom_base-9.4.json",
+      "mode": "custom",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49005
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_fraud_base-9.4.json",
+      "mode": "fraud",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49351
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_open_base-9.4.json",
+      "mode": "open",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49048
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_private_base-9.4.json",
+      "mode": "private",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49083
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_regulated_base-9.4.json",
+      "mode": "regulated",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49350
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_research_base-9.4.json",
+      "mode": "research",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49274
+    },
+    {
+      "file": "v2/base/base-9.4/min/chat_request_tenant_base-9.4.json",
+      "mode": "tenant",
+      "base_id": "base-9.4",
+      "prototype": false,
+      "bytes": 49183
+    }
+  ]
+}
