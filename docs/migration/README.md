@@ -44,6 +44,9 @@ See [BASE_AGENT_PLAYBOOK.md](../BASE_AGENT_PLAYBOOK.md) · root [AGENTS.md](../.
 | base-8.0 → base-9.0 | [base-8.0_to_base-9.0/](base-8.0_to_base-9.0/) | Constitution v2 · numbered name of base-9-prototype-7 · catalog release 2026-11-22 · parent base-8.0 · Zeus embed still base-7.1 · the 2026-11-22 suite measured these bytes as prototype-7 · current lock not run · `CURRENT.json` stays base-1 |
 | base-9.1-prototype-5 → base-9.2 | [base-9.1-prototype-5_to_base-9.2/](base-9.1-prototype-5_to_base-9.2/) | Constitution v3 · numbered name of base-9.1-prototype-5 · catalog release 2026-12-07 · not embedded · lab image still serves base-9.1 · `CURRENT.json` stays base-1 |
 | base-9.2 → base-9.3 | [base-9.2_to_base-9.3/](base-9.2_to_base-9.3/) | Diet of constitution v3 · numbered name of base-9.2-diet-014 · released catalog 2026-12-07 · not embedded · lab image still serves base-9.1 · `CURRENT.json` stays base-1 |
+| base-9.3-prototype-2 → base-9.4 | [base-9.3-prototype-2_to_base-9.4/](base-9.3-prototype-2_to_base-9.4/) | Numbered name of the sentence-review cut · constitution v3 · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
+| base-9.4 → base-10.0 | [base-9.4_to_base-10.0/](base-9.4_to_base-10.0/) | Constitution v4 · strategy fts teaches the Couchbase query object · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
+| base-10.0 → base-10.1 | [base-10.0_to_base-10.1/](base-10.0_to_base-10.1/) | Hybrid phrase repair · a phrase with no field name stays hybrid query text · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
 
 ## When you finish a new hop
 
