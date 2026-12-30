@@ -30,6 +30,9 @@ Catalog **JSON packs** live under `v2/base/base-N/` (not here). Production pin i
 | [WISH_I_KNEW_DUAL.md](WISH_I_KNEW_DUAL.md) | The two gap channels. |
 | [LESSONS_LEARNED.md](LESSONS_LEARNED.md) | Reading of the exam. Not a law. |
 | [CONTRIDICTION_FIGHTS.md](CONTRIDICTION_FIGHTS.md) | Snapshot of the current pack's fights. Not a law. |
+| [BASE_10_1_INSTRUCTION.md](BASE_10_1_INSTRUCTION.md) | Line review of the base-10.1 system instruction. Not a law. The model does not receive it. |
+| [../logic_review/LOGIC_BASE_10_1_diet-017/LINE_BY_LINE.md](../logic_review/LOGIC_BASE_10_1_diet-017/LINE_BY_LINE.md) | What diet-017 changed in that instruction, line by line. Those bytes are numbered `base-10.2`. |
+| [migration/base-10.1_to_base-10.2/README.md](migration/base-10.1_to_base-10.2/README.md) | Numbered name of diet-017. Not a release. `CURRENT.json` stays base-1. The lab basic build serves base-10.2. |
 | [migration/](migration/README.md) | Hop archives. What that hop shipped. |
 
 ## Layout (where things go)
@@ -108,6 +111,9 @@ The index is [migration/README.md](migration/README.md). Each folder is an archi
 
 | Path | Topic |
 | --- | --- |
+| [../v2/base/base-10.2/](../v2/base/base-10.2/) | Numbered name of diet-017, 2026-12-30. Not a release. The lab basic build serves this pack beside base-9.4. `CURRENT.json` stays base-1. |
+| [../v2/base/base-10.1-diet-017/](../v2/base/base-10.1-diet-017/) | Parent folder base-10.2 was named from. |
+| [../v2/base/base-10.1/](../v2/base/base-10.1/) | Hybrid-phrase repair of base-10.0. Not a release. |
 | [../v2/base/base-9.3/](../v2/base/base-9.3/) | Released catalog, 2026-12-07. Numbered name of the kept grok-4.7 diet base-9.2-diet-014. Not embedded. Not the pin. |
 | [../v2/base/base-9.2/](../v2/base/base-9.2/) | Previous catalog, 2026-12-07. Numbered name of base-9.1-prototype-5. Not embedded. Not the pin. |
 | [../v2/base/base-9.1-prototype-5/](../v2/base/base-9.1-prototype-5/) | Working folder base-9.2 was named from. Stays on disk. |

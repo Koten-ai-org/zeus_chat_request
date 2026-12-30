@@ -47,6 +47,7 @@ See [BASE_AGENT_PLAYBOOK.md](../BASE_AGENT_PLAYBOOK.md) · root [AGENTS.md](../.
 | base-9.3-prototype-2 → base-9.4 | [base-9.3-prototype-2_to_base-9.4/](base-9.3-prototype-2_to_base-9.4/) | Numbered name of the sentence-review cut · constitution v3 · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
 | base-9.4 → base-10.0 | [base-9.4_to_base-10.0/](base-9.4_to_base-10.0/) | Constitution v4 · strategy fts teaches the Couchbase query object · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
 | base-10.0 → base-10.1 | [base-10.0_to_base-10.1/](base-10.0_to_base-10.1/) | Hybrid phrase repair · a phrase with no field name stays hybrid query text · not a release · pin stays base-9.2 · `CURRENT.json` stays base-1 |
+| base-10.1 → base-10.2 | [base-10.1_to_base-10.2/](base-10.1_to_base-10.2/) | Numbered name of diet-017 · not a release · lab basic build serves base-10.2 beside base-9.4 · `CURRENT.json` stays base-1 |
 
 ## When you finish a new hop
 

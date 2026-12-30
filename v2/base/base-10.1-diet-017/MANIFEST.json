@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "base_id": "base-10.1-diet-017",
+  "kind": "base",
+  "status": "accepted",
+  "note": "base-10.1-diet-017 keeps diet-015 and adds the full-text close after the doc_keys project. That doc_keys bind is the full-text close. A hybrid search projects @step.node_ids. Accepted and numbered as base-10.2. Contract hash stays the parent stamp. CURRENT.json stays base-1. Against its parent, the analytics file is 48,925 → 49,013 (+88) characters and the system message is 11,953 → 12,041 (+88). The system message grew, so this is not a size keep on the prompt. The 2026-12-30 fourteen-row keep spot opened both scopes. On that suffix, against the parent, beer is 19,770 → 19,858 and travel is 28,625 → 28,713. Against base-10.1 the spot is 14/14 both, rounds 36 → 34. Nothing that base-10.1 met went miss. diet-015 stays the parent.",
+  "paths": {
+    "min": "v2/base/base-10.1-diet-017/min",
+    "text": "v2/base/base-10.1-diet-017/text",
+    "bible": "docs/BIBLE.md",
+    "roadmap": "docs/ROADMAP.md",
+    "create_base": "docs/CREATE_BASE.md",
+    "response_output_schema": "v2/base/base-10.1-diet-017/response_output_schema.json",
+    "response_output_example": "v2/base/base-10.1-diet-017/response_output_example.json"
+  },
+  "parent_source": "v2/base/base-10.1-diet-015",
+  "updated_at": "2026-12-30T03:21:36Z",
+  "generator": "scripts/new_base.py",
+  "catalogs": [
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_analytics_base-10.1-diet-017.json",
+      "mode": "analytics",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49076
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_auto_base-10.1-diet-017.json",
+      "mode": "auto",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49557
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_code_base-10.1-diet-017.json",
+      "mode": "code",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49466
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_custom_base-10.1-diet-017.json",
+      "mode": "custom",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49224
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_fraud_base-10.1-diet-017.json",
+      "mode": "fraud",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49570
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_open_base-10.1-diet-017.json",
+      "mode": "open",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49267
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_private_base-10.1-diet-017.json",
+      "mode": "private",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49302
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_regulated_base-10.1-diet-017.json",
+      "mode": "regulated",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49569
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_research_base-10.1-diet-017.json",
+      "mode": "research",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49493
+    },
+    {
+      "file": "v2/base/base-10.1-diet-017/min/chat_request_tenant_base-10.1-diet-017.json",
+      "mode": "tenant",
+      "base_id": "base-10.1-diet-017",
+      "prototype": false,
+      "bytes": 49402
+    }
+  ]
+}
