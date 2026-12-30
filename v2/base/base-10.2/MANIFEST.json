@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "base_id": "base-10.2",
+  "kind": "base",
+  "status": "numbered",
+  "note": "base-10.2 is the numbered name of base-10.1-diet-017. No new sentence. Not a release. Contract hash stays the copied stamp md5:5aacbf1d7a4d9d5de9436cdffbce050f. CURRENT.json stays base-1. The lab basic build serves this pack beside base-9.4. The locked suite of base-10.1 against diet-017, three runs, scored better 1, worse 0, same 28. Report baseline/reports/2026-12-29-diet-017-full/.",
+  "paths": {
+    "min": "v2/base/base-10.2/min",
+    "text": "v2/base/base-10.2/text",
+    "bible": "docs/BIBLE.md",
+    "roadmap": "docs/ROADMAP.md",
+    "create_base": "docs/CREATE_BASE.md",
+    "response_output_schema": "v2/base/base-10.2/response_output_schema.json",
+    "response_output_example": "v2/base/base-10.2/response_output_example.json"
+  },
+  "parent_source": "v2/base/base-10.1-diet-017",
+  "updated_at": "2026-12-30T06:41:32Z",
+  "generator": "scripts/new_base.py",
+  "catalogs": [
+    {
+      "file": "v2/base/base-10.2/min/chat_request_analytics_base-10.2.json",
+      "mode": "analytics",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49049
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_auto_base-10.2.json",
+      "mode": "auto",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49530
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_code_base-10.2.json",
+      "mode": "code",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49439
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_custom_base-10.2.json",
+      "mode": "custom",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49197
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_fraud_base-10.2.json",
+      "mode": "fraud",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49543
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_open_base-10.2.json",
+      "mode": "open",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49240
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_private_base-10.2.json",
+      "mode": "private",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49275
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_regulated_base-10.2.json",
+      "mode": "regulated",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49542
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_research_base-10.2.json",
+      "mode": "research",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49466
+    },
+    {
+      "file": "v2/base/base-10.2/min/chat_request_tenant_base-10.2.json",
+      "mode": "tenant",
+      "base_id": "base-10.2",
+      "prototype": false,
+      "bytes": 49375
+    }
+  ]
+}

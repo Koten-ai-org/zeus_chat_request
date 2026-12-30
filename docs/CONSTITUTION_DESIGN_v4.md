@@ -82,3 +82,5 @@ Fail the pack when a line does any of these:
 The locked suite of base-9.4 against base-10.0 on 2026-12-09 scored better 0, worse 3, same 20. The report is `baseline/reports/2026-12-09-base-10/2026-12-09_base-9_4_vs_base-10_0.html`. The three worse rows are hybrid targets. base-10.0 sent `strategy` `fts` and a `conjuncts` of `description` matches for words the question did not tie to a field name.
 
 `v2/base/base-10.1` keeps the base-10.0 query object and adds four sentences. A phrase the question does not tie to a field name is one phrase, not two facets. That phrase is not an indexed facet, and it is not split into `match` leaves. Two or more such phrases fill the hybrid pipeline, each phrase its own `query` `text`. A full-text question that names a field still uses `strategy` `fts` and a `query` object. base-10.0 stays the measured bytes.
+
+`v2/base/base-10.2` is the numbered name of diet-017. It does not add a sentence to this page. The search law above stays. The hop is [base-10.1_to_base-10.2](migration/base-10.1_to_base-10.2/README.md).

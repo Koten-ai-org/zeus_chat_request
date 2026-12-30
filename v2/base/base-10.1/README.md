@@ -16,7 +16,7 @@ Ship pack for chat_request catalogs. **Design docs** live under [`docs/`](../../
 | **Roadmap** | [ROADMAP.md](../../../docs/ROADMAP.md) |
 | **How this pack was created** | [CREATE_BASE.md](../../../docs/CREATE_BASE.md) |
 | **Prompt assembly** | [PROMPT_ASSEMBLY.md](../../../docs/PROMPT_ASSEMBLY.md) |
-| **Production pin** | Still **base-1** in `CURRENT.json`. The served Zeus pin stays **base-9.2**. |
+| **Production pin** | Still **base-1** in `CURRENT.json`. The lab basic build later moved from this pack to [`base-10.2`](../base-10.2/). |
 
 Hybrid-phrase repair of base-10.0. Not a release. Embedded in lab image `zeus:1.0.0-beta.3-ze491-b101`. A phrase the question does not tie to a field name stays `strategy` `hybrid` and `query` with `text`. Two or more such phrases stay the hybrid pipeline. A full-text question that names a field stays `strategy` `fts` and a `query` object. Do not run `scan_catalogs`. After `--refresh-manifest`, set MANIFEST `status` back to `hybrid_phrase` and `parent_source` back to `v2/base/base-10.0`.
 
